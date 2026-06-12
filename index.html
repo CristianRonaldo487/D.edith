@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti 💙</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="fondo"></div>
+
+    <div class="principal">
+
+        <h1>💙 Para Ti 💙</h1>
+
+        <p class="subtitulo">
+            Hay personas que hacen la vida más bonita...
+        </p>
+
+        <div class="galeria">
+
+            <div class="foto">
+                <img src="foto5.jpg.jpeg" alt="">
+            </div>
+
+            <div class="foto">
+                <img src="foto2.jpg.jpeg" alt="">
+            </div>
+
+        </div>
+
+        <button onclick="abrirCarta()">
+            💌 Abrir Carta
+        </button>
+
+    </div>
+
+    <!-- CARTA -->
+
+    <div class="overlay" id="overlay">
+
+        <div class="carta">
+
+            <img src="foto1.jpg.jpeg" class="mini mini1">
+            <img src="foto2.jpg.jpeg" class="mini mini2">
+            <img src="foto3.jpg.jpeg" class="mini mini3">
+            <img src="foto4.jpg.jpeg" class="mini mini4">
+
+            <h2>💙 Minita - Dina Edith💙</h2>
+
+
+            <p>
+                Arriesgate y dame otra oportunidad. No te pido que sea ahora ni que me respondas de inmediato, solo que no cierres la puerta por completo. Si algún día sientes que realmente he cambiado y que soy una mejor persona, me gustaría que me permitieras demostrártelo.
+
+Ha pasado un año y medio desde que terminamos, y aunque el tiempo siguió avanzando, hay algo que nunca cambió en mí, lo que siento por ti. Este último mes que hemos vuelto a hablar me hizo darme cuenta de que sigo enamorado de ti. Tal vez me ilusioné rápido, pero fue porque, a pesar de todo, sigues siendo la persona con la que quisiera compartir mi vida.
+
+No quiero volver al pasado ni repetir los mismos errores. Lo que quiero es que construyamos algo nuevo, más maduro, más fuerte y más sincero. Quiero volver contigo, porque después de todo este tiempo entendí que no he encontrado a nadie que me haga sentir lo que tú me haces sentir.
+
+No te estoy pidiendo una respuesta ahora. Solo quería que supieras la verdad: todavía te amo, todavía pienso en nosotros y, si existe una posibilidad, por pequeña que sea, me gustaría que volviéramos a intentarlo.
+
+
+            </p>
+
+
+            <h3>🌹 Escucho Borroso...!!!! :) 🌹</h3>
+
+            <button onclick="cerrarCarta()">
+                Cerrar
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- MÚSICA -->
+
+    <audio id="musica" loop hidden>
+        <source src="musica.mp3.mpeg" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
